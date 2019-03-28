@@ -1,4 +1,4 @@
-# ## ### Earthquakes Application 
+# Earthquakes Application 
 
 ### 1- Simple Liste For Earthquake Application :
 
